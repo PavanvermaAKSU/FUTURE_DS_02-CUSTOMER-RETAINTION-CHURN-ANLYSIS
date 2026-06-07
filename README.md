@@ -373,9 +373,11 @@ The Power BI dashboard gives a clear view of churn patterns and business impact.
 Overall, this project combines data cleaning, dashboard analysis, risk segmentation, revenue analysis and machine learning prediction in one complete workflow.
 
 🛡️ FACE MASK DETECTION SYSTEM
+
 Internship Details
-Field	Details
-Intern ID	CITS2674
-Intern Name	PAVAN KUMAR VERMA
-Duration	4 Weeks
-Project Name	FACE MASK DETECTION SYSTEM
+
+Field	           Details
+Intern ID	           CITS2674
+Intern Name	      PAVAN KUMAR VERMA
+Duration	           4 Weeks
+Project Name	      CUSTOMER CHURN ANALYSIS DASHBOARD
