@@ -371,3 +371,11 @@ This project helped me understand how customer churn analysis works in a real bu
 The Power BI dashboard gives a clear view of churn patterns and business impact. The machine learning model adds a prediction part, which can help identify customers who may leave in the future.
 
 Overall, this project combines data cleaning, dashboard analysis, risk segmentation, revenue analysis and machine learning prediction in one complete workflow.
+
+🛡️ FACE MASK DETECTION SYSTEM
+Internship Details
+Field	Details
+Intern ID	CITS2674
+Intern Name	PAVAN KUMAR VERMA
+Duration	4 Weeks
+Project Name	FACE MASK DETECTION SYSTEM
